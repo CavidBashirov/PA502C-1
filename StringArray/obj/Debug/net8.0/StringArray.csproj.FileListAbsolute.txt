@@ -1,0 +1,14 @@
+C:\PA502\StringArray\StringArray\bin\Debug\net8.0\StringArray.exe
+C:\PA502\StringArray\StringArray\bin\Debug\net8.0\StringArray.deps.json
+C:\PA502\StringArray\StringArray\bin\Debug\net8.0\StringArray.runtimeconfig.json
+C:\PA502\StringArray\StringArray\bin\Debug\net8.0\StringArray.dll
+C:\PA502\StringArray\StringArray\bin\Debug\net8.0\StringArray.pdb
+C:\PA502\StringArray\StringArray\obj\Debug\net8.0\StringArray.GeneratedMSBuildEditorConfig.editorconfig
+C:\PA502\StringArray\StringArray\obj\Debug\net8.0\StringArray.AssemblyInfoInputs.cache
+C:\PA502\StringArray\StringArray\obj\Debug\net8.0\StringArray.AssemblyInfo.cs
+C:\PA502\StringArray\StringArray\obj\Debug\net8.0\StringArray.csproj.CoreCompileInputs.cache
+C:\PA502\StringArray\StringArray\obj\Debug\net8.0\StringArray.dll
+C:\PA502\StringArray\StringArray\obj\Debug\net8.0\refint\StringArray.dll
+C:\PA502\StringArray\StringArray\obj\Debug\net8.0\StringArray.pdb
+C:\PA502\StringArray\StringArray\obj\Debug\net8.0\StringArray.genruntimeconfig.cache
+C:\PA502\StringArray\StringArray\obj\Debug\net8.0\ref\StringArray.dll
